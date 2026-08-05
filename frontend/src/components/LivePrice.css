@@ -1,0 +1,60 @@
+.live-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.live-price {
+  font-family: var(--mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.live-price.flash-up {
+  background-color: rgba(0, 230, 118, 0.18);
+  color: var(--green);
+}
+
+.live-price.flash-down {
+  background-color: rgba(255, 23, 68, 0.18);
+  color: var(--red);
+}
+
+.live-change {
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  align-self: center;
+}
+
+.live-dot.live {
+  background: var(--green);
+  box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.6);
+  animation: live-pulse 1.6s infinite;
+}
+
+.live-dot.stale {
+  background: var(--text3);
+}
+
+@keyframes live-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.5); }
+  70%  { box-shadow: 0 0 0 6px rgba(0, 230, 118, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0); }
+}
+
+.live-updated {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text3);
+  align-self: center;
+}

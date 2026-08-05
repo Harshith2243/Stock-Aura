@@ -1,0 +1,124 @@
+.dashboard { display: flex; flex-direction: column; gap: 24px; }
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mover-empty {
+  color: var(--text3);
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 8px 0;
+}
+
+.page-title {
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.page-sub { font-size: 12px; color: var(--text3); margin-top: 2px; }
+
+.dash-search { width: 280px; }
+
+.movers-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.mover-card { min-height: 120px; }
+
+.mover-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+.mover-item:last-child { border-bottom: none; }
+.mover-item:hover .mover-ticker { color: var(--accent); }
+
+.mover-ticker {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  transition: color 0.15s;
+}
+
+/* Watchlist table */
+.watchlist-table { width: 100%; }
+
+.wl-thead, .wl-row {
+  display: grid;
+  grid-template-columns: 80px 90px 80px 90px 80px 80px 30px;
+  align-items: center;
+  padding: 8px 4px;
+  gap: 8px;
+}
+
+.wl-thead {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text3);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.wl-row {
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.12s;
+  border-bottom: 1px solid var(--border);
+}
+.wl-row:hover { background: var(--bg3); }
+.wl-row:last-child { border-bottom: none; }
+
+.wl-ticker {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.wl-price {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+}
+
+.wl-vol {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text2);
+}
+
+.wl-remove {
+  color: var(--text3);
+  font-size: 16px;
+  border-radius: 4px;
+  padding: 2px 4px;
+  transition: color 0.1s;
+}
+.wl-remove:hover { color: var(--red); }
+
+.refresh-btn {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text3);
+  padding: 4px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+}
+.refresh-btn:hover { color: var(--accent); border-color: var(--accent); }
