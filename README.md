@@ -347,14 +347,23 @@ Add screenshots here.
 screenshots/
 
 dashboard.png
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/b27715d5-2d9c-462b-ba88-ea590737a954" />
+
 
 portfolio.png
+<img width="1916" height="902" alt="image" src="https://github.com/user-attachments/assets/c2fdb980-8473-41a3-bcc6-72eed41a7dde" />
+
 
 signals.png
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/e16b22a4-bb48-4d4c-b124-4b050b039cb5" />
+
 
 chat.png
 
-stock-detail.png
+<img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/66c43544-7a94-4f8a-bc52-7c7d2da99831" />
+Ai-chart.png
+<img width="1918" height="915" alt="image" src="https://github.com/user-attachments/assets/16636e20-cb87-4dd3-b8e8-860be0f4b15e" />
+
 ```
 
 ---
